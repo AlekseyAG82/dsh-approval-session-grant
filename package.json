@@ -12,6 +12,14 @@
     "permissions",
     "danger-full-access"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlekseyAG82/AG_dsh-approval-session-grant.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AlekseyAG82/AG_dsh-approval-session-grant/issues"
+  },
+  "homepage": "https://github.com/AlekseyAG82/AG_dsh-approval-session-grant#readme",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
