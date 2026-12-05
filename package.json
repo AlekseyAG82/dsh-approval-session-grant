@@ -1,6 +1,6 @@
 {
   "name": "@local/approval-session-grant",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": true,
   "type": "module",
   "description": "DeepSeek Harness plugin: a third choice in tool approval prompts — full access for the rest of the session.",
