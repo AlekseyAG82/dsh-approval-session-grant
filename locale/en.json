@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Approval: allow for this session",
+    "description": "Adds a third choice to tool approval prompts — full access until this session ends — and settings for scope, hint, language and error fallback.",
+    "detail": "docs/DETAIL.md"
+  }
+}

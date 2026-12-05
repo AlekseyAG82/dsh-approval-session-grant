@@ -1,0 +1,3 @@
+- insert:
+    - id: approval-session-grant
+      name: '@local/approval-session-grant'
